@@ -1,0 +1,4 @@
+Hello World!
+Welcome to C programming.
+
+I am currently making a word counter.
